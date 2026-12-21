@@ -233,6 +233,9 @@
 
     .cat.digital { color: var(--plum); background: var(--plum-soft); }
     .cat.winter { color: #8F4414; background: var(--orange-soft); }
+    .cat.today { color: #FFFDF8; background: var(--orange-dark); letter-spacing: 0.01em; }
+    .item.today { border-color: #EBC29A; }
+    .item.today .topline { flex-wrap: wrap; row-gap: 2px; }
 
     .go {
       margin-left: auto;
@@ -400,11 +403,29 @@
     </aside>
 
     <div class="section-label">
-      <h2>실속 꿀템 5선</h2>
-      <span>2026.12 기준</span>
+      <h2>오늘의 꿀템 + 실속 꿀템 5선</h2>
+      <span>2026.12.21 기준</span>
     </div>
 
-    <section class="items" aria-label="실속 꿀템 5선 카드">
+    <section class="items" aria-label="오늘의 꿀템과 실속 꿀템 5선 카드">
+
+      <a class="item today" href="https://link.coupang.com/a/jEpUIaeHdI" target="_blank" rel="noopener noreferrer sponsored"
+         aria-label="오늘의 꿀템 · 12/21, 휴비딕 디지털 시계 온습도계 (화이트), 가습기 틀지 감으로 정할 필요 없이 방 온습도를 큰 숫자로 확인 (시계 글씨 작음·AAA 별매), 11,800원, 가격은 쿠팡 변동 가능 — 쿠팡에서 보기 (새 창)">
+        <img class="thumb" src="assets/day6_1221_item1.png" width="320" height="320" alt="휴비딕 디지털 시계 온습도계 (화이트)" decoding="async">
+        <div class="body">
+          <div class="topline">
+            <span class="num">00</span>
+            <span class="cat today">오늘의 꿀템 · 12/21</span>
+            <span class="go">쿠팡에서 보기 →</span>
+          </div>
+          <h2 class="name">휴비딕 디지털 시계 온습도계 (화이트)</h2>
+          <p class="desc">가습기 틀지 감으로 정할 필요 없이 방 온습도를 큰 숫자로 확인 (시계 글씨 작음·AAA 별매)</p>
+          <div class="bottom">
+            <span class="price">11,800원</span>
+            <span class="price-note">가격은 쿠팡 변동 가능</span>
+          </div>
+        </div>
+      </a>
 
       <a class="item" href="https://link.coupang.com/a/jwgnAohyLc" target="_blank" rel="noopener noreferrer sponsored"
          aria-label="01 홈플래닛 LED 모니터 스크린바, 책상 눈부심 줄여주는 모니터 조명, 16,730원, 가격은 쿠팡 변동 가능 — 쿠팡에서 보기 (새 창)">

@@ -11,6 +11,7 @@
 
 | 번호 | 상품 | 가격 | 링크 |
 | --- | --- | --- | --- |
+| 00 (오늘의 꿀템 · 12/21) | 휴비딕 디지털 시계 온습도계 (화이트) | 11,800원 | https://link.coupang.com/a/jEpUIaeHdI |
 | 01 | 홈플래닛 LED 모니터 스크린바 | 16,730원 | https://link.coupang.com/a/jwgnAohyLc |
 | 02 | 신지모루 65W GaN 3포트 충전기 | 22,900원 | https://link.coupang.com/a/jwgtPleDn2 |
 | 03 | 지클릭커 에르고 버티컬 무소음 마우스 | 18,900원 | https://link.coupang.com/a/jwgx18Xkce |
